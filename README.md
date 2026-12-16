@@ -1,8 +1,6 @@
 # Wutcharin Thatan
 
-**Associate Director, FinTech Data & Automation at Agoda** · Bangkok, Thailand
-
-I lead a finance data and automation team and build tools that help people make better decisions with less manual work. My background spans finance, analytics and aviation. I’m especially interested in what makes AI useful in production: clear ownership, reliable data, and a way to check the results.
+Hi, I’m Oui. I work on finance data and automation at Agoda in Bangkok. Outside work, I’m learning how to build useful tools with AI. Most of my projects start with a question I want to explore or a small problem I’d like to solve.
 
 [Portfolio](https://wutcharin.com) · [LinkedIn](https://www.linkedin.com/in/wutcharin/)
 
@@ -14,8 +12,6 @@ I lead a finance data and automation team and build tools that help people make 
 | **[Thailand Strategy Map](https://wutcharin.com/thaiciv/)** | An interactive map for exploring Thailand through public data on the economy, infrastructure, and tourism. |
 | **[Wutcharin.com](https://github.com/wutcharinth/Wutcharin)** | The source for my portfolio, case studies, and interactive demos. |
 
-## How I build
+## What I’m learning
 
-I start with one workflow and test it with the people who use it. I build with Python, SQL, React, and TypeScript, and design AI workflows with evaluation and a clear handoff for exceptions.
-
-> Exceptions deserve people. Patterns deserve code.
+I’m experimenting with AI-assisted development, interactive data stories, and better ways to help people learn by doing. I try to start small, put something usable in front of people, and see what I missed.
